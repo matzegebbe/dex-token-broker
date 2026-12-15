@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.5](https://github.com/matzegebbe/dex-token-broker/compare/v0.9.4...v0.9.5) (2026-12-15)
+
+
+### Bug Fixes
+
+* **security:** require Go 1.27.5 for source builds ([#76](https://github.com/matzegebbe/dex-token-broker/issues/76)) ([aac38cf](https://github.com/matzegebbe/dex-token-broker/commit/aac38cf045bae3464f79de3f987aeb69f9541f06))
+
 ## [0.9.4](https://github.com/matzegebbe/dex-token-broker/compare/v0.9.3...v0.9.4) (2026-11-19)
 
 
